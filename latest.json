@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T23:17:20+08:00",
-  "trade_date": "2026-12-10",
+  "generated_at": "2026-12-11T20:13:08+08:00",
+  "trade_date": "2026-12-11",
   "market_status": "open",
   "quotes": [
     {
@@ -8,10 +8,10 @@
       "code": "TAIEX",
       "status": "ok",
       "reason": null,
-      "prev_close": "38633.29",
-      "open": "39108.59",
-      "change": "+475.30",
-      "change_pct": "+1.23",
+      "prev_close": "38880.12",
+      "open": "37758.85",
+      "change": "-1121.27",
+      "change_pct": "-2.88",
       "official_prev_close": null,
       "prev_close_mismatch": false,
       "source": "證交所即時報價"
@@ -21,11 +21,11 @@
       "code": "0050",
       "status": "ok",
       "reason": null,
-      "prev_close": "90.45",
-      "open": "92.75",
-      "change": "+2.30",
-      "change_pct": "+2.54",
-      "official_prev_close": "90.45",
+      "prev_close": "91.10",
+      "open": "87.45",
+      "change": "-3.65",
+      "change_pct": "-4.01",
+      "official_prev_close": "91.10",
       "prev_close_mismatch": false,
       "source": "證交所即時報價"
     },
@@ -34,11 +34,11 @@
       "code": "00631L",
       "status": "ok",
       "reason": null,
-      "prev_close": "24.15",
-      "open": "25.24",
-      "change": "+1.09",
-      "change_pct": "+4.51",
-      "official_prev_close": "24.15",
+      "prev_close": "24.57",
+      "open": "22.61",
+      "change": "-1.96",
+      "change_pct": "-7.98",
+      "official_prev_close": "24.57",
       "prev_close_mismatch": false,
       "source": "證交所即時報價"
     },
@@ -47,22 +47,22 @@
       "code": "00685L",
       "status": "ok",
       "reason": null,
-      "prev_close": "7.82",
-      "open": "8.16",
-      "change": "+0.34",
-      "change_pct": "+4.35",
-      "official_prev_close": "7.82",
+      "prev_close": "8.01",
+      "open": "7.37",
+      "change": "-0.64",
+      "change_pct": "-7.99",
+      "official_prev_close": "8.01",
       "prev_close_mismatch": false,
       "source": "證交所即時報價"
     }
   ],
   "live": {
-    "status": "title_only",
-    "title": "2026/12/10(四)華許鷹派升息!美股跌不完?最後一次升息有多遠？【早晨財經速解讀】",
-    "url": "https://www.youtube.com/watch?v=5dzsqSb3o1M",
-    "description": "開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。\n參加財經皓角總經訂閱：\n財經皓角會員 https://yutinghao.finance \n\n我的粉絲專頁 https://reurl.cc/n563rd\n網站參加會員手冊 https://reurl.cc/rvvqAr\n如有疑問，歡迎來信 jackieyutw@gmail.com\n\"\"\"\"\" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D \"\"\"\"\" (不提供退款服務)\n\n00:00 市場總覽\n03:50 聯準會升息\n06:40 點陣圖\n09:00 經濟歧見\n13:45 就業市場\n15:20 消費收縮\n19:10 週期對照\n23:30 研究歷史\n26:30 台灣央行\n27:50 零售衝擊\n31:20 總結\n\n《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。\n\n免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。",
+    "status": "pending",
+    "title": null,
+    "url": null,
+    "description": null,
     "summary": null,
-    "updated_at": "2026-12-10T23:17:20+08:00"
+    "updated_at": null
   },
   "error": null
 }
