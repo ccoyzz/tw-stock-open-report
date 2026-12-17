@@ -1,8 +1,61 @@
 {
-  "generated_at": "2026-12-17T14:19:23+08:00",
+  "generated_at": "2026-12-17T14:40:35+08:00",
   "trade_date": "2026-12-17",
-  "market_status": "error",
-  "quotes": [],
+  "market_status": "open",
+  "quotes": [
+    {
+      "name": "台灣加權指數",
+      "code": "TAIEX",
+      "status": "ok",
+      "reason": null,
+      "prev_close": "36866.52",
+      "open": "37487.85",
+      "change": "+621.33",
+      "change_pct": "+1.69",
+      "official_prev_close": null,
+      "prev_close_mismatch": false,
+      "source": "證交所即時報價"
+    },
+    {
+      "name": "元大台灣50",
+      "code": "0050",
+      "status": "ok",
+      "reason": null,
+      "prev_close": "86.50",
+      "open": "88.40",
+      "change": "+1.90",
+      "change_pct": "+2.20",
+      "official_prev_close": "86.50",
+      "prev_close_mismatch": false,
+      "source": "證交所即時報價"
+    },
+    {
+      "name": "元大台灣50正2",
+      "code": "00631L",
+      "status": "ok",
+      "reason": null,
+      "prev_close": "22.00",
+      "open": "22.98",
+      "change": "+0.98",
+      "change_pct": "+4.45",
+      "official_prev_close": "22.00",
+      "prev_close_mismatch": false,
+      "source": "證交所即時報價"
+    },
+    {
+      "name": "群益臺灣加權正2",
+      "code": "00685L",
+      "status": "ok",
+      "reason": null,
+      "prev_close": "7.11",
+      "open": "7.40",
+      "change": "+0.29",
+      "change_pct": "+4.08",
+      "official_prev_close": "7.11",
+      "prev_close_mismatch": false,
+      "source": "證交所即時報價"
+    }
+  ],
   "live": {
     "status": "pending",
     "title": null,
@@ -11,5 +64,5 @@
     "summary": null,
     "updated_at": null
   },
-  "error": "證交所即時報價: HTTP 502"
+  "error": null
 }
