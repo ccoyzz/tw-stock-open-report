@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-12-25T11:17:55+08:00",
+  "trade_date": "2026-12-25",
+  "market_status": "closed",
+  "quotes": [],
+  "live": {
+    "status": "pending",
+    "title": null,
+    "url": null,
+    "description": null,
+    "summary": null,
+    "updated_at": null
+  },
+  "error": null
+}
